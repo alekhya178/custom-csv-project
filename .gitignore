@@ -1,0 +1,15 @@
+# Bytecode
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Generated benchmark outputs
+benchmark_test.csv
+write_custom_out.csv
+write_std_out.csv
+
+# VS Code settings
+.vscode/
