@@ -50,7 +50,7 @@ with open("out.csv", "w", encoding="utf-8", newline="") as fh:
 
 Run:
 ```
-    python test_compare.py
+python test_compare.py
 ```
 
 ## Benchmark (results)
